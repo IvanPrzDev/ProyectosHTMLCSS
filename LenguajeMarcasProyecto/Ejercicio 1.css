@@ -1,0 +1,54 @@
+img { 
+    width: 250px; 
+    margin-bottom: 10px;
+    box-shadow: 2px 2px 0 black;
+    /*En este apartado establecemos el tamaño de la imagen, el margen del borde
+    inferior con la tabla y la sobra deseada*/
+}
+
+table {
+	border: 3px red solid;
+	border-collapse: collapse;
+    width: 37,5px 150px 62,5px;
+    box-shadow: 2px 2px 0 black;
+    margin-left: 5px;
+    /*En la tabla colapsamos los bordes para que se unan y le asignamos
+    el color, sombra y margen izquierdo requerido*/
+}
+
+thead {
+    background-color: pink;
+    font-family: Verdana;
+    /*En la cabecera le asignamos el color de fondo y la fuente del texto*/
+}
+
+td {
+    font-family: Impact;
+    padding-left:  5px;
+    border: 3px red solid;
+    border-collapse: collapse;
+    /*Se le asigna la fuente, sangrado izquierdo y el color deseado del borde*/
+}
+
+.columna-especifica {
+    background-color: hotpink;
+    /*Establecemos el fondo de la columna especifica*/
+}
+
+.columna-especifica-reproduciendo {
+    background-color: hotpink;
+    color:red;
+    font-weight: bold ;
+    text-shadow: 2px 2px 2px black;
+    /*Establecemos el fondo de la columna especifica que
+    se está reproduciendo, el color del texto, que sea negrita y sombra deseada*/
+}
+
+.reproduciendo {
+    background-color: yellow;
+    color:red;
+    font-weight: bold ;
+    text-shadow: 2px 2px 2px black;
+    /*Establecemos el fondo de la fila especifica reproduciendo
+    con el color de fondo, del texto, negrita y sombra deseada*/
+}

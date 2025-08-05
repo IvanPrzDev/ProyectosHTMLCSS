@@ -1,0 +1,38 @@
+img {
+    width: 50px;
+    /*Asignamos el tamaño de las imagenes usadas para
+    los metodos de pago*/
+}
+
+.texto {
+    font-family: Verdana;
+    /*Asignamos la fuente del titulo de cada campo del formulario*/
+}
+
+form {
+    font-family: 'calibri';
+    font-weight: bold;
+    color: darkblue;
+    background-color: lightskyblue;
+    /*Asignamos la fuente del interior con el estilo deseado, 
+    además de establecer el color del fondo*/
+}
+
+input#boton {
+    /*Le damos estilo al botón de enviar estableciendo su tamaño, color, margenes,
+    sangrado y con POINTER haremos que al pasar el ratón por encima,
+    cambie de forma el cursor*/
+    font-size: 32px;
+    background-color: darkblue;
+    color: skyblue;
+    margin-left: 25px;
+    margin-bottom: 25px;
+    margin-right: 600px;
+    padding: 25px 25px;
+    cursor: pointer;
+}
+
+fieldset {
+    border-color: darkblue;
+    /*Asignamos el color de los bordes de los campos del formulario*/
+}

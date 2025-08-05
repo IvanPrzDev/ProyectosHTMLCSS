@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head> <!--Asignamos el charset, título y enlace al css en el que daremos el estilo al html-->
+	<meta charset= "utf-8">
+	<link rel="stylesheet" type="text/css" href="Ejercicio 2.css">
+	<title>Ejercicio 2</title>
+
+</head>
+<body>
+	<form action="Ejercicio 2.1.html" method="get"> 
+	<!--Abrimos el formulario. Usamos el metodo GET para que muestre los datos introducidos
+	en la URL y enlazamos el html que se ejecutara al pulsar el button del formulario-->
+		<fieldset> 
+			<!--Creamos el primer campo, con las etiquetas legend, establecemos la clase en la que daremos estilo en css, FOR, NAME y ID identificarán
+			el apartado del formulario. Con la etiqueta SELECT y OPTION podemos establecer una pestaña con diferentes opciones en las que solo se puede elegir una-->
+		<legend class="texto">Entradas</legend>
+		<label for="Entradas">Número de entradas
+		<select name="Entradas" id="Entradas">
+			<option value="1">1</option>
+			<option value="2">2</option>
+			<option value="3">3</option>
+			<option value="4">4</option>
+			<option value="5">5</option>
+		</select>	
+		<br><br> <!--Salto de linea doble-->
+			<!--Creamos otra pestaña en la que se asigna el tipo de asiento deseado-->
+		<label for="Categoría">Categoría
+		<select name="Categoría" id="Categoría">
+			<option value="1">Pista General</option>
+			<option value="2">Grada Baja</option>
+			<option value="3">Grada Alta</option>
+
+		</select>
+		</fieldset> <!--Cerramos el primer campo-->
+		
+		<fieldset>
+			<!--Creamos otro campo en el que se introduciran los datos del comprador.
+			Con la etiqueta input, los datos ingresados será almacenados y mostrados posteriormente en la URL con el metodo GET`.-->
+		<legend class="texto">Datos del comprador</legend>
+			<label for="nombre">Nombre</label>
+			<input type="text" id="nombre" name="nombre" />
+			<br><br><!--Salto de linea doble-->
+			<label for="apellidos">Apellidos</label>
+			<input type="text" id="apellidos" name="apellidos" />
+			<br><br><!--Salto de linea doble-->
+			<label for="correo">E-mail</label>
+			<input type="email" id="correo" name="correo" />
+			<br><br><!--Salto de linea doble-->
+			<label for="Fechanacimiento">Fecha de nacimiento</label>
+			<input type="date"id="Fechanacimiento" name="Fechanacimiento"/>
+
+		</fieldset> <!--Cerramos el segundo campo-->
+		
+		<fieldset>
+			<!--En este ultimo campo, el comprador puede seleccionar el metodo de pago usando el tipo radio.
+			Para ello, abrimos parrafo, input para guardar el metodo seleccionado, y un src con cada imagen almacenada en la carpeta imagenes a las
+			que después daremos el estilo deseado en css-->
+		<legend class="texto">Pago</legend>
+		<label>Selecciona método de pago: </label>
+			<p><input type="radio" name="metodopago" value="Visa"> <img src="imagenes/visalogo.png"/></p>
+			<p><input type="radio" name="metodopago" value="Mastercard"> <img src="imagenes/mastercardlogo.png"/></p>
+			<p><input type="radio" name="metodopago" value="Paypal"> <img src="imagenes/paypallogo.png"/></p>
+			<p><input type="radio" name="metodopago" value="Bizum"> <img src="imagenes/bizumlogo.png"/></p>
+			<p><input type="checkbox" name="condiciones" value="aceptaCondiciones"> Acepto las condiciones de compra</p>
+			<p><input type="submit" name="procederpago" id="boton" value="Proceder al pago"></p>
+			<!--Con el tipo checkbox creamos una pestaña en la que el comprador debe clickar para
+			aceptar las condiciones de compra. El tipo submit crea un boton que almacenara todos los datos y opciones
+			ingresadas por el comprador y lo llevará al archivo html ejercicio 2.1-->
+		</fieldset>
+		
+		<!--Cerramos el ultimo campo, cuerpo y html-->
+		
+</body>
+</html>

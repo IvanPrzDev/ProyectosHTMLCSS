@@ -1,0 +1,15 @@
+.boton {
+    font-size: 32px;
+    font-family: Impact;
+    background-color: darkblue;
+    color: skyblue;
+    padding: 25px 25px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-left: 25px;
+    margin-bottom: 25px;
+    margin-right: 600px;
+    margin-bottom: 25px;
+    /*Asignamos el tamño, la fuente, el fondo, color, sangrado, eliminamos el subrayado con
+    "text decoration none", y añadimos los margeners deseados del texto*/
+}

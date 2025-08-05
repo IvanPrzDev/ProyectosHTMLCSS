@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Eurovision> 
+<!--He estado dandole vueltas pero realmente no se si está hecho correctamente.-->
+
+<!--Creamos el xml con su correspondiente encoding y creamos la etiqueta madre (eurovisión)
+Luego he creado la subetiqueta país en la que en cada una de ellas aparecerá toda la información de cada
+país en concreto con sus correspondientes etiquetas (nombre del país, 
+titutlo, artista, idioma y video)-->
+<País>
+    <nombre_del_país>Alemania</nombre_del_país>
+    <título_original>Rockstars</título_original>
+    <título_castellano>Estrellas del rock</título_castellano>
+    <artista>Malik Harris</artista>
+    <idioma>Inglés</idioma>
+    <video>D3FN2umFaM8</video>
+</País>
+<País>
+    <nombre_del_país>España</nombre_del_país>
+    <título_original>SloMo</título_original>
+    <título_castellano>Cámara lenta</título_castellano>
+    <artista>Chanel</artista>
+    <idioma>Español</idioma> <idioma>Inglés</idioma>
+    <video>TO2yGXVQCfo</video>
+</País>
+<País>
+    <nombre_del_país>Finlandia</nombre_del_país>
+    <título_original>Jezebel</título_original>
+    <título_castellano>Jezebel</título_castellano>
+    <artista>The Rasmus</artista>
+    <idioma>Inglés</idioma>
+    <video>XtMfCf3vFbc</video>
+</País>
+<País>
+    <nombre_del_país>Italia</nombre_del_país>
+    <título_original>Brividi</título_original>
+    <título_castellano>Escalofríos</título_castellano>
+    <artista>Mahmood &amp; Blanco</artista>
+    <idioma>Inglés</idioma>
+    <video>4MgMhzfUmiA</video>
+</País>
+<País>
+    <nombre_del_país>Ucrania</nombre_del_país>
+    <título_original>Stefania</título_original>
+    <título_castellano>Estefanía</título_castellano>
+    <artista>Kalush Orchstra</artista>
+    <idioma>Ucraniano</idioma>
+    <video>UiEGVYOruLk</video>
+</País>
+</Eurovision>
